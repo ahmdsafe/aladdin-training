@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>التدريب اليومي — صيدليات علاء الدين</title>
+<meta name="theme-color" content="#0b4fa8">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.svg">
+<style>
+  :root { --blue:#0b4fa8; --red:#e2231a; }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background: linear-gradient(160deg, #0b4fa8 0%, #083a7d 100%);
+    color: #fff; display: flex; align-items: center; justify-content: center;
+    padding: 24px; text-align: center;
+  }
+  .card { width: 100%; max-width: 420px; }
+  .logo {
+    width: 132px; height: 132px; border-radius: 28px; background: #fff;
+    display: flex; align-items: center; justify-content: center; margin: 0 auto 22px;
+    box-shadow: 0 12px 30px rgba(0,0,0,.28);
+  }
+  .logo img { width: 108px; height: 108px; object-fit: contain; }
+  h1 { font-size: 26px; margin: 0 0 6px; font-weight: 700; letter-spacing: .2px; }
+  .sub { font-size: 15px; opacity: .82; margin: 0 0 28px; }
+  .btn {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    width: 100%; padding: 18px 20px; border-radius: 16px; border: 0;
+    background: #fff; color: var(--blue); font-size: 19px; font-weight: 700;
+    text-decoration: none; cursor: pointer; box-shadow: 0 10px 26px rgba(0,0,0,.25);
+    font-family: inherit;
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--red); }
+  .hint { margin-top: 22px; font-size: 13px; line-height: 1.7; opacity: .75; }
+  .rule { height: 4px; width: 64px; background: var(--red); border-radius: 2px; margin: 0 auto 18px; }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="logo"><img src="icon.svg" alt=""></div>
+    <h1>التدريب اليومي</h1>
+    <p class="sub">صيدليات علاء الدين</p>
+    <div class="rule"></div>
+    <a class="btn" id="open" href="https://script.google.com/macros/s/AKfycbwiQeSFgHUGfUSu4lJG5JZ2yYM23gQEI5Us87rgtKKr8zYwXT_W0poQt6SdbVWOMHOPQ3w/exec" target="_blank" rel="noopener">
+      <span class="dot"></span> فتح التطبيق
+    </a>
+    <p class="hint">اضغط للتثبيت من قائمة المتصفح، أو أضف الصفحة للمفضلة.</p>
+  </main>
+</body>
+</html>
