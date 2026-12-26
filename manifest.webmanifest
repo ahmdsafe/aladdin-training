@@ -1,0 +1,16 @@
+{
+  "name": "التدريب اليومي — صيدليات علاء الدين",
+  "short_name": "التدريب اليومي",
+  "description": "تطبيق التدريب اليومي لفريق صيدليات علاء الدين",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b4fa8",
+  "theme_color": "#0b4fa8",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
